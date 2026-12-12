@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>QDown — One App for Every Download</title>
+<meta name="description" content="QDown downloads videos, torrents, ebooks and direct links in one clean app. 16-connection acceleration, no ads, no tracking. One-time $19.99.">
+<style>
+  :root{
+    --bg:#0d1424; --bg2:#121c31; --card:#18233c; --line:#263556;
+    --txt:#e8edf7; --muted:#97a6c4; --accent:#a855f7; --accent2:#7c3aed;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--bg);color:var(--txt);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.65}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+  header{position:sticky;top:0;z-index:10;background:rgba(13,20,36,.9);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+  .nav{display:flex;align-items:center;justify-content:space-between;height:68px}
+  .logo{font-weight:800;font-size:20px;letter-spacing:.5px}
+  .logo span{color:var(--accent)}
+  .nav-links{display:flex;gap:28px;align-items:center;font-size:14px;color:var(--muted)}
+  .nav-links a:hover{color:var(--txt)}
+  .btn{display:inline-block;background:linear-gradient(135deg,var(--accent),var(--accent2));color:#fff;padding:13px 26px;border-radius:10px;font-weight:700;font-size:15px;border:none;cursor:pointer;transition:transform .15s,box-shadow .15s}
+  .btn:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(168,85,247,.35)}
+  .btn-sm{padding:9px 18px;font-size:13px}
+  .hero{text-align:center;padding:96px 24px 70px;background:radial-gradient(ellipse at 50% 0%,rgba(168,85,247,.16),transparent 60%)}
+  .badge{display:inline-block;border:1px solid var(--line);background:var(--card);color:var(--muted);border-radius:999px;padding:6px 16px;font-size:13px;margin-bottom:24px}
+  .hero h1{font-size:clamp(36px,6vw,60px);line-height:1.15;letter-spacing:-1.5px;margin-bottom:20px}
+  .hero h1 em{font-style:normal;color:var(--accent)}
+  .hero p{font-size:18px;color:var(--muted);max-width:640px;margin:0 auto 34px}
+  .hero-actions{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+  .btn-ghost{background:var(--card);border:1px solid var(--line)}
+  .note{font-size:13px;color:var(--muted);margin-top:18px}
+  section{padding:72px 24px}
+  .sec-title{text-align:center;font-size:32px;letter-spacing:-.8px;margin-bottom:12px}
+  .sec-sub{text-align:center;color:var(--muted);margin-bottom:44px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}
+  .feature{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:28px}
+  .feature .ico{width:42px;height:42px;border-radius:10px;background:rgba(168,85,247,.14);display:flex;align-items:center;justify-content:center;font-size:22px;margin-bottom:16px}
+  .feature h3{font-size:18px;margin-bottom:8px}
+  .feature p{color:var(--muted);font-size:14px}
+  .pricing{background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .price-card{max-width:460px;margin:0 auto;background:var(--card);border:1px solid var(--accent);border-radius:18px;padding:36px;text-align:center}
+  .price-card .tag{color:var(--accent);font-weight:700;font-size:14px;letter-spacing:1px;text-transform:uppercase}
+  .price{font-size:56px;font-weight:800;letter-spacing:-2px;margin:14px 0 4px}
+  .price small{font-size:16px;color:var(--muted);font-weight:400}
+  .price-card ul{list-style:none;text-align:left;margin:26px 0 30px}
+  .price-card li{padding:9px 0 9px 30px;position:relative;color:var(--muted);font-size:15px}
+  .price-card li:before{content:"✓";position:absolute;left:4px;color:var(--accent);font-weight:800}
+  .price-card .btn{width:100%}
+  .faq{max-width:760px;margin:0 auto}
+  .faq details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px 22px;margin-bottom:12px}
+  .faq summary{cursor:pointer;font-weight:600}
+  .faq p{color:var(--muted);margin-top:12px;font-size:14px}
+  footer{border-top:1px solid var(--line);padding:34px 24px;text-align:center;color:var(--muted);font-size:13px}
+  footer a:hover{color:var(--accent)}
+  footer .links{display:flex;gap:20px;justify-content:center;margin-bottom:12px;flex-wrap:wrap}
+  @media(max-width:640px){.nav-links a:not(.btn){display:none}.nav-links{gap:12px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <div class="logo">Q<span>Down</span></div>
+    <div class="nav-links">
+      <a href="#features">Features</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#faq">FAQ</a>
+      <!-- TODO: replace href="#" on the two Buy Now buttons with your Creem Payment Link -->
+      <a href="#" class="btn btn-sm">Buy Now</a>
+    </div>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="badge">One license · Every download · No subscription</div>
+  <h1>Every download,<br><em>one clean app.</em></h1>
+  <p>Videos, torrents, ebooks and direct links — all in one place. Fast multi-connection downloads, zero ads, zero tracking.</p>
+  <div class="hero-actions">
+    <a href="#" class="btn">Get QDown — $19.99</a>
+    <a href="#features" class="btn btn-ghost">See features</a>
+  </div>
+  <div class="note">One-time payment · Lifetime license · Free updates</div>
+</div>
+
+<section id="features">
+  <div class="wrap">
+    <div class="sec-title">Everything you need to download</div>
+    <div class="sec-sub">Built for speed, privacy and simplicity.</div>
+    <div class="grid">
+      <div class="feature"><div class="ico">⬇</div><h3>All-in-One</h3><p>Videos, HTTP/HTTPS files, public web files, ebooks, .torrent files and magnet links — one unified downloader.</p></div>
+      <div class="feature"><div class="ico">⚡</div><h3>16-Connection Speed</h3><p>aria2-powered multi-threaded downloads with automatic fallback. Paste multiple mirror links for parallel P2SP acceleration.</p></div>
+      <div class="feature"><div class="ico">🧲</div><h3>Smart Torrents</h3><p>Pick exactly which files to download, sorted by size. DHT, PEX and public trackers built in for better peer discovery.</p></div>
+      <div class="feature"><div class="ico">▶</div><h3>Video, Done Right</h3><p>yt-dlp engine handles YouTube and most public video sites, with FFmpeg merge and cookie support when needed.</p></div>
+      <div class="feature"><div class="ico">🔒</div><h3>Private by Design</h3><p>No telemetry, no account required. Login cookies are stored locally only and never uploaded anywhere.</p></div>
+      <div class="feature"><div class="ico">♾</div><h3>Yours Forever</h3><p>Pay once, use forever. Free updates and no recurring fees — unlike subscription downloaders.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="pricing" id="pricing">
+  <div class="wrap">
+    <div class="sec-title">Simple pricing</div>
+    <div class="sec-sub">No plans to compare. No traps.</div>
+    <div class="price-card">
+      <div class="tag">Lifetime License</div>
+      <div class="price">$19.99 <small>USD</small></div>
+      <div class="note" style="margin-top:0">One payment. All features. All future updates.</div>
+      <ul>
+        <li>All download types unlocked</li>
+        <li>16-connection acceleration</li>
+        <li>Multi-mirror P2SP support</li>
+        <li>Torrent file selection</li>
+        <li>Free updates, no subscription</li>
+      </ul>
+      <!-- TODO: replace href="#" with your Creem Payment Link -->
+      <a href="#" class="btn">Buy Now — $19.99</a>
+      <div class="note">Secure checkout by Creem · Cards, Apple Pay, Google Pay</div>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="sec-title">Questions, answered</div>
+    <div class="faq">
+      <details><summary>Is this a subscription?</summary><p>No. Pay $19.99 once and the license is yours for life, including future updates.</p></details>
+      <details><summary>Which platforms does it run on?</summary><p>Windows. A macOS build is available separately.</p></details>
+      <details><summary>Do I need to create an account?</summary><p>No account is required to use QDown. Your download list and settings stay on your device.</p></details>
+      <details><summary>What if downloads from a video site are blocked?</summary><p>Some sites block certain network IPs. Switching network node usually resolves it. The app also supports importing cookies.txt for sites that require a login session.</p></details>
+      <details><summary>What is the refund policy?</summary><p>See our <a href="terms.html" style="color:var(--accent)">Terms &amp; Refund Policy</a> for details.</p></details>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="links"><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a><a href="mailto:yingxulie@gmail.com">Contact</a></div>
+    <div>© 2026 QDown. All rights reserved.</div>
+  </div>
+</footer>
+</body>
+</html>
