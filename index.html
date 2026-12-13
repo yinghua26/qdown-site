@@ -48,6 +48,11 @@
   .price-card li{padding:9px 0 9px 30px;position:relative;color:var(--muted);font-size:15px}
   .price-card li:before{content:"✓";position:absolute;left:4px;color:var(--accent);font-weight:800}
   .price-card .btn{width:100%}
+  .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px;max-width:980px;margin:0 auto}
+  .step{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:26px}
+  .step .num{width:34px;height:34px;border-radius:50%;background:rgba(168,85,247,.16);color:var(--accent);font-weight:800;display:flex;align-items:center;justify-content:center;margin-bottom:14px}
+  .step h3{font-size:17px;margin-bottom:8px}
+  .step p{color:var(--muted);font-size:14px}
   .faq{max-width:760px;margin:0 auto}
   .faq details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px 22px;margin-bottom:12px}
   .faq summary{cursor:pointer;font-weight:600}
@@ -66,8 +71,7 @@
       <a href="#features">Features</a>
       <a href="#pricing">Pricing</a>
       <a href="#faq">FAQ</a>
-      <!-- TODO: replace href="#" on the two Buy Now buttons with your Creem Payment Link -->
-      <a href="#" class="btn btn-sm">Buy Now</a>
+      <a href="#pricing" class="btn btn-sm">Buy Now</a>
     </div>
   </div>
 </header>
@@ -77,7 +81,7 @@
   <h1>Every download,<br><em>one clean app.</em></h1>
   <p>HTTP/HTTPS files, torrents, ebooks and direct links — all in one place. Fast multi-connection downloads, zero ads, zero tracking.</p>
   <div class="hero-actions">
-    <a href="#" class="btn">Get QDown — $9.9</a>
+    <a href="#pricing" class="btn">Get QDown — $9.9</a>
     <a href="#features" class="btn btn-ghost">See features</a>
   </div>
   <div class="note">One-time payment · Lifetime license · Free updates</div>
@@ -113,9 +117,20 @@
         <li>Torrent file selection</li>
         <li>Free updates, no subscription</li>
       </ul>
-      <!-- TODO: replace href="#" with your Creem Payment Link -->
-      <a href="#" class="btn">Buy Now — $9.9</a>
-      <div class="note">Secure checkout by Creem · Cards, Apple Pay, Google Pay</div>
+      <a href="#how" class="btn">Buy Now — $9.9</a>
+      <div class="note">Checkout happens inside the app · Cards, Apple Pay &amp; Google Pay via Creem</div>
+    </div>
+  </div>
+</section>
+
+<section id="how">
+  <div class="wrap">
+    <div class="sec-title">How to buy</div>
+    <div class="sec-sub">Purchase is completed in the app, so your license is bound to your own PC — no keys to copy by hand.</div>
+    <div class="steps">
+      <div class="step"><div class="num">1</div><h3>Get the app</h3><p>Download QDown for Windows and launch it. No account, no sign-up.</p></div>
+      <div class="step"><div class="num">2</div><h3>Try it free</h3><p>Every feature is unlocked for 30 days. Download whatever you need.</p></div>
+      <div class="step"><div class="num">3</div><h3>Buy in one click</h3><p>Go to Settings → License → Buy. Pay $9.9 by card, Apple Pay or Google Pay. Your license is issued and activated automatically.</p></div>
     </div>
   </div>
 </section>
